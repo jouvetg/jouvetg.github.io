@@ -51,23 +51,13 @@
         
           <li><a href="/about">About</a></li>
         
-          <li><a href="/publications">Publications</a></li>
-        
-          <li><a href="/films">Films</a></li>
-        
-          <li><a href="/openings">Openings</a></li>
-        
-          <li><a href="/grants">Grants</a></li>
-        
-          <li><a href="/talks">Talks</a></li>
+          <li><a href="/research">Research</a></li>
         
           <li><a href="/teaching">Teaching</a></li>
         
-          <li><a href="/exhibitions">Exhibitions</a></li>
+          <li><a href="/outreach">Outreach</a></li>
         
-          <li><a href="/media">Media</a></li>
-        
-          <li><a href="/fieldworks">Fieldworks</a></li>
+          <li><a href="/fieldwork">Fieldwork</a></li>
         
 	  </ul>
 	</div>
@@ -78,16 +68,49 @@
     <div class="container-fluid">
       <div class="row">
         <div id="gridid" class="col-sm-12">
-  
+  <style>
+.tc { display: flex; flex-wrap: wrap; gap: 22px; align-items: flex-start; margin: 10px 0 30px 0; }
+.tc-img { flex: 0 0 250px; margin: 0; }
+.tc-img img { width: 100%; margin: 0 0 4px 0 !important; border-radius: 6px !important; }
+.tc-txt { flex: 1 1 320px; }
+.tc-txt h3 { margin-top: 0; }
+.tc-meta { font-size: 95%; opacity: 0.85; margin-bottom: 8px; }
+.tc-cap { font-size: 85%; opacity: 0.8; margin: 0; }
+</style>
+
 <h1 id="teaching">Teaching</h1>
 
+<h2 id="current-courses">Current courses</h2>
+
+<div class="tc">
+  <div class="tc-img">
+    <img src="/images/teaching/modnum-matterhorn.jpg" alt="Modelled temperature field inside the Matterhorn" />
+    <p class="tc-cap">Modelled temperature inside the Matterhorn, one of the exercises of the course.</p>
+  </div>
+  <div class="tc-txt">
+    <h3>Modélisation numérique</h3>
+    <p class="tc-meta">Lecturer, Bachelor (2nd year), University of Lausanne, <b>autumn semesters since 2022</b></p>
+    <p>In this course, students learn to turn natural processes into numerical models written in Python, and to run numerical experiments that reproduce reality. The approach is essentially practical: each week, a short lecture is followed by a two-hour session in the computer room, where students build their own code step by step. The examples range from the trajectory of a volcanic bomb to a magmatic intrusion, the contamination of a river, the permafrost of the Matterhorn and, finally, the flow of a glacier, with an emphasis on how similar the codes are for processes of very different nature.</p>
+    <p><a href="https://jouvetg.github.io/modnum">Course material (in French)</a></p>
+  </div>
+</div>
+
+<div class="tc">
+  <div class="tc-img">
+    <img src="/images/teaching/glamod-rhone.jpg" alt="Modelled evolution of the Rhone Glacier from 1880 to 2100" />
+    <p class="tc-cap">Rhone Glacier modelled from 1880 to 2100.</p>
+  </div>
+  <div class="tc-txt">
+    <h3>Glacier modelling</h3>
+    <p class="tc-meta">Co-lecturer, Master, module of the course "Glaciers and glaciated landscapes", University of Lausanne, <b>autumn semesters 2025 and 2026</b></p>
+    <p>This module gives an overview of the physical processes that govern the evolution of mountain glaciers, and of how to model them numerically. It is hands-on: over three afternoons, each student uses the <a href="https://igm-model.org">Instructed Glacier Model (IGM)</a> to model the past and future evolution of a Swiss glacier of their choice in a mini-project, from the calibration of the model to its extent at the Little Ice Age and its fate by the end of the century.</p>
+    <p><a href="https://jouvetg.github.io/glamod">Course material</a></p>
+  </div>
+</div>
+
+<h2 id="earlier-teaching">Earlier teaching</h2>
+
 <ul>
-  <li>
-    <p>Glaciers and glaciated landscapes (Co-Lecturer) - Master (<a href="http://www.unil.ch">UNIL</a>, Autumn semester 2025, 2026)</p>
-  </li>
-  <li>
-    <p>Modelisation numérique (Lecturer) - Bachelor (<a href="http://www.unil.ch">UNIL</a>, Autumn semester 2022, 2023, 2024, 2025, 2026)</p>
-  </li>
   <li>
     <p>Physics of Glaciers (co-Lecturer) - Master (<a href="http://www.ethz.ch">ETHZ</a>, Autumn semesters 2015, 2016, 2017, 2018 and 2019)</p>
   </li>
@@ -108,6 +131,9 @@
   </li>
 </ul>
 
+<h1 id="student-projects">Student projects</h1>
+
+<p>I regularly supervise internships, Bachelor and Master projects in glacier modelling, most of them based on the <a href="https://igm-model.org">Instructed Glacier Model</a>. Typical topics include the modelling of present-day or past glaciers of the Alps and Greenland, the age of ice and the transport of particles and debris within glaciers, and the reconstruction of past climate from glacial footprints. The prerequisites are a keen interest in glacier processes and some basics in Python programming (or the willingness to learn). Feel free to <a href="mailto:guillaume.jouvet@unil.ch">contact me</a> if you are interested.</p>
 
 </div>
 
@@ -121,22 +147,21 @@
 	  <div class="row">
 		<div class="col-sm-4">
 			
-            <p>&copy 2022 Guillaume Jouvet </p>
 
-              <p>I am part of the <a href="https://www.unil.ch/idyst/en/home.html" target="_blank">Institute of Earth Surface Dynamics (IDYST) </a> at the University of Lausanne (UNIL)</p>
+              <p><a href="https://www.unil.ch/idyst/en/home.html" target="_blank">Institute of Earth Surface Dynamics</a><br/>Faculty of Geosciences and Environment<br/>University of Lausanne</p>
 
 		   <p>  </p><p>
             		  
 		</div>
 
 		<div class="col-sm-4">
-            <p>Contact Guillaume via email: <a href="mailto:guillaume.jouvet@unil.ch" target="_blank">guillaume.jouvet@unil.ch</a> <br/> <br/>  <small> This webpage was built from the one of <a href="ethan-pickering.github.io" target="_blank"> Ethan Pickering </a>, which derives from these <a href="https://github.com/sbryngelson/academic-website-template"> templates </small> </a>.
+            <p><a href="mailto:guillaume.jouvet@unil.ch" target="_blank">guillaume.jouvet@unil.ch</a> <br/>
 </p>
 		</div>
 
 
 		<div class="col-sm-4">
-            <p>Coordinates: <br/> Quartier UNIL-Mouline <br/> Bâtiment Géopolis, Office 3105 <br/> Faculty of Geosciences and Environment <br/> CH-1015 Lausanne <br/> Switzerland <br/>
+            <p>Quartier UNIL-Mouline <br/> Bâtiment Géopolis, Office 3105 <br/> Faculty of Geosciences and Environment <br/> CH-1015 Lausanne <br/> Switzerland <br/>
 </p>
 		</div>
 
